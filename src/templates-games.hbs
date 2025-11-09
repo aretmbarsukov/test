@@ -1,0 +1,13 @@
+{{#each games}}
+  <li class="item">
+    {{#if images}}
+      <img src="{{images}}" alt="" class="img">
+    {{else}}
+      <img src="https://static.thenounproject.com/png/504708-200.png" alt="" class="img">
+    {{/if}}
+    <h2 class="title">{{title}}</h2>
+    <p class="genre">{{genre}}</p>
+    <p class="platforms">{{platforms}}</p>
+    <p class="note">{{note}}</p>
+  </li>
+{{/each}}
